@@ -1,0 +1,48 @@
+ <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 0px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">How much does it cost to rent a porta potty in the United States?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">The porta potty rental cost nationwide varies based on location and unit type, typically ranging from $125 to $500. Factors such as the average cost of portable toilet rental nationwide depend on the duration and frequency of cleaning required.</p>
+                <h4 class="template4 palooma" style="font-size:large;">How many porta potties do I need for a 100-person event?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">For a standard event lasting 8 hours, we recommend at least two portable toilets for events nationwide. If alcohol is served, increasing your portable bathroom rental nationwide count by 20% is suggested to maintain hygiene.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Do portable toilets need a water source or electricity?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">A standard porta potty nationwide is self-contained and requires no hookups. However, a restroom trailer rental nationwide may require a 110-volt power source and a standard garden hose connection for full functionality.</p>
+                <h4 class="template4 palooma" style="font-size:large;">How often are the units cleaned during a rental period?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Our portable sanitation rentals nationwide include a standard weekly service. For high-traffic sites in Chicago or Phoenix, we offer daily servicing to ensure you always have the cleanest portable toilet nationwide.</p>
+                <h4 class="template4 palooma" style="font-size:large;">What is the difference between a porta potty and a deluxe unit?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">A standard porta potty nationwide includes a toilet and urinal, while a deluxe portable toilet rental nationwide features a non-splash urinal and an integrated foot-pump sink for better hygiene.</p>
+                <div class="callalooma mx-auto"><a href="tel:870-306-3280">Click Here To Call Us (870) 306-3280</a></div>
+            </div>
+        </div>
+        </section>
+       </div>
+    
+    
+    <br><br><br><br>
+    <div class="containeralooma">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">#State Insights: Population,<br> Zip Codes, Influence, and Service Areas</h2>
+        <p>aloomaidcontentscity</p>
+        <p style="color:black;">Zip Codes in #State that we also serve: <i>aloomaidzip</i></p>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Cities Close To #State That We Also Serve</h2>
+        <div class="row">
+            aloomaidcitycloseto
+        </div>
+        <br><br>
+        aloomaidembeddedmap
+        </section>
+    </div>
